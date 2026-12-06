@@ -2,7 +2,8 @@ build/
 dist/
 xcuserdata/
 .DS_Store
-store/
+store/*
+!store/framed-2026-12/
 .build-dd/
 build-tools/
 DerivedData/

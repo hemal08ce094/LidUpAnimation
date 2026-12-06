@@ -1,0 +1,3 @@
+# Raw captures are ~125 MB (over the repo's 50 MB media limit); rebuild them
+# with capture.sh. The macOS wallpapers are Apple's and stay local too.
+raw/
